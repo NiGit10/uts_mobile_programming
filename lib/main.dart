@@ -80,11 +80,11 @@ class ProfileScreen extends StatelessWidget {
             // GANTI DENGAN DATA DIRIMU
             const ListTile(
               leading: Icon(Icons.badge),
-              title: Text('Nama: ACHMAD LUKMAN SYAIFUL RIZAL'), 
+              title: Text('Nama: MUHAMMAD NICKO DWI PRADANA'), 
             ),
             const ListTile(
               leading: Icon(Icons.numbers),
-              title: Text('NIM : 224140198 '),
+              title: Text('NIM : 224140236 '),
             ),
             const Spacer(), // Memberi jarak ke bawah
             ElevatedButton(
